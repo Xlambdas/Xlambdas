@@ -1,16 +1,41 @@
-## Hi there 👋
+# XLS.studio
 
-<!--
-**Xlambdas/Xlambdas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build software systems focused on automation, productivity, and interactive tools.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### px-cli
+
+Command-line tool for fast project and task execution with minimal friction. [git repo - px-cli](https://github.com/Xlambdas/px-cli)
+
+### Email Manager
+
+Outlook automation tool that organizes emails, removes outdated messages, and generates structured summaries. [git repo - email manager](https://github.com/Xlambdas/Email-Manager)
+
+### Obsidian RPG Plugin
+
+Plugin that transforms personal productivity into a game system with quests, experience, and progression mechanics.
+
+
+### Hand Gesture Control
+
+Computer vision project using a webcam to trigger system actions through hand movements.
+
+
+---
+
+## Skills
+
+* TypeScript / React
+* Python (automation, AI, systems)
+* UI/UX design
+* Software architecture and optimization
+
+---
+
+## Links
+
+[XLS.studio](https://xlambdas.github.io/XLS.studio/)
+
